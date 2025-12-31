@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(sp.constitution)",
+      "Bash(.specify/scripts/bash/create-phr.sh:*)",
+      "Bash(ls -la \"D:\\\\my-working-files\\\\E\\\\hackathon-2\\\\phas1\\\\history\\\\prompts\"\" 2>/dev/null || echo \"history directory does not exist yet \")",
+      "Skill(sp.specify)",
+      "Bash(git fetch:*)",
+      "Bash(powershell.exe -NoProfile -Command \".specify/scripts/powershell/create-new-feature.ps1 -Json -Number 1 -ShortName ''task-management'' ''CLI Todo Application with task management capabilities''\")"
+    ]
+  }
+}
